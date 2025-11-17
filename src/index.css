@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: #f3f4f6;
+}
+
+/* Hide scrollbar for react-window List component while keeping functionality */
+.react-window-list {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+.react-window-list::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+/* Custom scrollbar styling for table container */
+.custom-scrollbar {
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: rgba(59, 130, 246, 0.5) rgba(229, 231, 235, 0.3); /* Firefox: thumb and track */
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 10px; /* Width of vertical scrollbar */
+  height: 10px; /* Height of horizontal scrollbar */
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(229, 231, 235, 0.3); /* Track color with transparency */
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(59, 130, 246, 0.6); /* Thumb color with transparency */
+  border-radius: 10px;
+  border: 2px solid rgba(229, 231, 235, 0.3); /* Border to create glass effect */
+  backdrop-filter: blur(10px);
+  transition: background 0.2s ease;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(59, 130, 246, 0.8); /* Darker on hover */
+}
+
+.custom-scrollbar::-webkit-scrollbar-corner {
+  background: rgba(229, 231, 235, 0.3); /* Corner where scrollbars meet */
+}
